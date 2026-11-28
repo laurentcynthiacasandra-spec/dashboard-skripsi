@@ -1299,6 +1299,44 @@ def halaman_sentimen() -> None:
     pivot["Neg_pct"] = (pivot["Negatif"] / pivot["Total"] * 100).round(1)
     pivot = pivot.reset_index()
 
+    # --- Kartu KPI: semua angka mengikuti filter yang dipilih ---
+    total_f = int(pivot["Total"].sum())
+    pos_f = int(pivot["Positif"].sum())
+    neg_f = int(pivot["Negatif"].sum())
+    pos_pct_f = (pos_f / total_f * 100) if total_f else 0.0
+    neg_pct_f = (neg_f / total_f * 100) if total_f else 0.0
+    if dari and sampai:
+        periode_kpi = f"{dari.strftime('%d/%m/%Y')} – {sampai.strftime('%d/%m/%Y')}"
+    elif tahun != "Semua tahun":
+        periode_kpi = f"tahun {tahun}"
+    else:
+        periode_kpi = "seluruh periode"
+    app_kpi = "semua aplikasi" if aplikasi == "Semua aplikasi" else aplikasi
+    _fmt_angka = lambda v: f"{v:,}".replace(",", ".")
+    _fmt_pct = lambda v: f"{v:.1f}%".replace(".", ",")
+
+    k1, k2, k3, k4 = st.columns(4)
+    with k1:
+        metrik_kecil("Total ulasan", _fmt_angka(total_f),
+                     f"{app_kpi}, {periode_kpi}", warna_aksen="#1E5A8A")
+    with k2:
+        metrik_kecil("Sentimen positif", _fmt_pct(pos_pct_f),
+                     f"{_fmt_angka(pos_f)} ulasan", warna_aksen="#10B981")
+    with k3:
+        metrik_kecil("Sentimen negatif", _fmt_pct(neg_pct_f),
+                     f"{_fmt_angka(neg_f)} ulasan", warna_aksen="#EF4444")
+    with k4:
+        if len(pivot) >= 2:
+            top = pivot.sort_values("Pos_pct", ascending=False).iloc[0]
+            metrik_kecil("Paling positif", str(top["aplikasi"]),
+                         f"{_fmt_pct(float(top['Pos_pct']))} positif", warna_aksen="#8B5CF6")
+        else:
+            sumber_kpi = "Label hybrid" if model == "Semua algoritma" else "Prediksi model"
+            metrik_kecil("Sumber sentimen", sumber_kpi,
+                         "semua ulasan" if model == "Semua algoritma" else model,
+                         warna_aksen="#8B5CF6")
+    st.markdown("<div style='height:0.6rem'></div>", unsafe_allow_html=True)
+
     if len(pivot) >= 2:
         tgi = pivot.sort_values("Pos_pct", ascending=False).iloc[0]
         trd = pivot.sort_values("Pos_pct", ascending=True).iloc[0]
