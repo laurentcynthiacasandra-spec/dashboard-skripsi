@@ -1315,26 +1315,22 @@ def halaman_sentimen() -> None:
     _fmt_angka = lambda v: f"{v:,}".replace(",", ".")
     _fmt_pct = lambda v: f"{v:.1f}%".replace(".", ",")
 
-    k1, k2, k3, k4 = st.columns(4)
-    with k1:
+    ada_banyak_app = len(pivot) >= 2
+    kolom_kpi = st.columns(4 if ada_banyak_app else 3)
+    with kolom_kpi[0]:
         metrik_kecil("Total ulasan", _fmt_angka(total_f),
                      f"{app_kpi}, {periode_kpi}", warna_aksen="#1E5A8A")
-    with k2:
+    with kolom_kpi[1]:
         metrik_kecil("Sentimen positif", _fmt_pct(pos_pct_f),
                      f"{_fmt_angka(pos_f)} ulasan", warna_aksen="#10B981")
-    with k3:
+    with kolom_kpi[2]:
         metrik_kecil("Sentimen negatif", _fmt_pct(neg_pct_f),
                      f"{_fmt_angka(neg_f)} ulasan", warna_aksen="#EF4444")
-    with k4:
-        if len(pivot) >= 2:
+    if ada_banyak_app:
+        with kolom_kpi[3]:
             top = pivot.sort_values("Pos_pct", ascending=False).iloc[0]
             metrik_kecil("Paling positif", str(top["aplikasi"]),
                          f"{_fmt_pct(float(top['Pos_pct']))} positif", warna_aksen="#8B5CF6")
-        else:
-            sumber_kpi = "Label hybrid" if model == "Semua algoritma" else "Prediksi model"
-            metrik_kecil("Sumber sentimen", sumber_kpi,
-                         "semua ulasan" if model == "Semua algoritma" else model,
-                         warna_aksen="#8B5CF6")
     st.markdown("<div style='height:0.6rem'></div>", unsafe_allow_html=True)
 
     if len(pivot) >= 2:
