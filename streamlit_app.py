@@ -1388,6 +1388,15 @@ def halaman_ringkasan() -> None:
 # ---------------------------------------------------------------------------
 
 
+def _reset_filter() -> None:
+    """Kembalikan semua filter Perbandingan Sentimen ke kondisi awal."""
+    st.session_state["fs_app"] = "Semua aplikasi"
+    st.session_state["fs_tahun"] = "Semua tahun"
+    st.session_state["fs_dari"] = None
+    st.session_state["fs_sampai"] = None
+    st.session_state["fs_model"] = "Semua algoritma"
+
+
 def halaman_sentimen() -> None:
     page_title("Perbandingan Sentimen", "Analisis proporsi sentimen antar aplikasi dan selang waktu")
     data = ringkasan_global()
@@ -1414,10 +1423,7 @@ def halaman_sentimen() -> None:
         with c7:
             st.write("")
             st.write("")
-            if st.button("Atur ulang", use_container_width=True):
-                for k in ["fs_app", "fs_tahun", "fs_dari", "fs_sampai", "fs_model"]:
-                    st.session_state.pop(k, None)
-                st.rerun()
+            st.button("Atur ulang", use_container_width=True, on_click=_reset_filter)
 
     if dari and sampai and dari > sampai:
         st.error("Tanggal 'Dari' tidak boleh lebih besar dari 'Sampai'.")
