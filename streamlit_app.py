@@ -19,19 +19,19 @@ st.set_page_config(
 )
 
 # Palet warna modern
-HD = "#1E5A8A"
-HD_DARK = "#0A3B5E"
-HD_LIGHT = "#E8F0F7"
-ACCENT = "#F59E0B"
-POS = "#10B981"
-NEG = "#EF4444"
+HD = "#1D3F6E"
+HD_DARK = "#0B2545"
+HD_LIGHT = "#E9EEF5"
+ACCENT = "#5B6B7F"
+POS = "#2F5D8C"
+NEG = "#A8875A"
 MUTED = "#64748B"
-BG = "#F8FAFC"
+BG = "#F4F6F9"
 CARD_BG = "#FFFFFF"
 BORDER = "#E2E8F0"
-IG_COLOR = "#8B5CF6"
-TT_COLOR = "#14B8A6"
-X_COLOR = "#1E3A5F"
+IG_COLOR = "#1D3F6E"
+TT_COLOR = "#5B7DA3"
+X_COLOR = "#9AA8B8"
 
 WAKTU_LATIH = {
     ("Instagram", "Naive Bayes"): 0.4, ("Instagram", "SVM"): 57.5,
@@ -64,16 +64,16 @@ _css_render("""
 
     /* Paksa tema terang di semua perangkat (termasuk mobile browser dark mode) */
     :root {color-scheme: light only !important;}
-    html {color-scheme: light only !important; background: #F8FAFC !important;}
-    body {background: #F8FAFC !important; color: #0F172A !important;}
+    html {color-scheme: light only !important; background: #F4F6F9 !important;}
+    body {background: #F4F6F9 !important; color: #0F172A !important;}
 
     html, body, [data-testid="stAppViewContainer"] * {
         font-family: 'Inter', -apple-system, sans-serif !important;
     }
     header, footer, #MainMenu {visibility: hidden;}
-    .stApp {background: #F8FAFC !important;}
+    .stApp {background: #F4F6F9 !important;}
     [data-testid="stAppViewContainer"], [data-testid="stHeader"], [data-testid="stMain"] {
-        background: #F8FAFC !important; color: #0F172A !important;
+        background: #F4F6F9 !important; color: #0F172A !important;
     }
     .main, .block-container {background: transparent !important; color: #0F172A !important;}
 
@@ -82,7 +82,7 @@ _css_render("""
         :root, html, body, .stApp,
         [data-testid="stAppViewContainer"], [data-testid="stMain"],
         [data-testid="stHeader"], .main, .block-container {
-            background: #F8FAFC !important;
+            background: #F4F6F9 !important;
             color: #0F172A !important;
             color-scheme: light only !important;
         }
@@ -91,7 +91,7 @@ _css_render("""
             color: #0F172A !important;
         }
         [data-testid="stSidebar"] * {color: #0F172A !important;}
-        [data-testid="stSidebar"] .sidebar-brand {color: #0A3B5E !important;}
+        [data-testid="stSidebar"] .sidebar-brand {color: #0B2545 !important;}
         /* Input, textarea, select agar tetap latar terang */
         input, textarea, select {
             background: #FFFFFF !important;
@@ -125,14 +125,14 @@ _css_render("""
     [data-testid="stSidebar"] > div {padding-top: 1.2rem;}
     .sidebar-brand {
         display: flex; align-items: center; gap: 0.5rem;
-        color: #1E5A8A; font-weight: 700; font-size: 1.05rem;
+        color: #1D3F6E; font-weight: 700; font-size: 1.05rem;
         padding: 0.4rem 0.6rem 1rem 0.6rem;
         border-bottom: 1px solid #E2E8F0;
         margin-bottom: 0.8rem;
     }
     .sidebar-brand-icon {
         width: 32px; height: 32px; border-radius: 8px;
-        background: linear-gradient(135deg, #1E5A8A 0%, #0A3B5E 100%);
+        background: linear-gradient(135deg, #1D3F6E 0%, #0B2545 100%);
         display: flex; align-items: center; justify-content: center;
         color: white; font-size: 1.1rem;
     }
@@ -157,9 +157,9 @@ _css_render("""
         background: #F1F5F9 !important;
     }
     [data-testid="stSidebar"] .stRadio > div[role="radiogroup"] > label:has(input:checked) {
-        background: linear-gradient(135deg, #1E5A8A 0%, #0A3B5E 100%) !important;
+        background: linear-gradient(135deg, #1D3F6E 0%, #0B2545 100%) !important;
         color: white !important;
-        box-shadow: 0 2px 8px rgba(30,90,138,0.25);
+        box-shadow: 0 2px 8px rgba(29,63,110,0.25);
     }
     [data-testid="stSidebar"] .stRadio > div[role="radiogroup"] > label:has(input:checked) p {
         color: white !important;
@@ -209,7 +209,7 @@ _css_render("""
         height: 44px !important;
         min-width: 44px !important;
         padding: 0 !important;
-        background-color: #1E5A8A !important;
+        background-color: #1D3F6E !important;
         background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><line x1='3' y1='6' x2='21' y2='6'/><line x1='3' y1='12' x2='21' y2='12'/><line x1='3' y1='18' x2='21' y2='18'/></svg>') !important;
         background-repeat: no-repeat !important;
         background-position: center !important;
@@ -223,7 +223,7 @@ _css_render("""
     }
     [data-testid="collapsedControl"] button:hover,
     [data-testid="stSidebarCollapsedControl"] button:hover {
-        background-color: #0A3B5E !important;
+        background-color: #0B2545 !important;
         transform: scale(1.05);
     }
     [data-testid="collapsedControl"] button *,
@@ -244,7 +244,7 @@ _css_render("""
         }
         [data-testid="stSidebar"] > div {padding-top: 2rem !important;}
         [data-testid="stSidebar"] .sidebar-brand {
-            color: #0A3B5E !important;
+            color: #0B2545 !important;
             font-size: 1.15rem !important;
         }
         [data-testid="stSidebar"] .stRadio > div[role="radiogroup"] > label {
@@ -262,9 +262,9 @@ _css_render("""
             opacity: 1 !important;
         }
         [data-testid="stSidebar"] .stRadio > div[role="radiogroup"] > label:has(input:checked) {
-            background: linear-gradient(135deg, #1E5A8A 0%, #0A3B5E 100%) !important;
-            border-color: #0A3B5E !important;
-            box-shadow: 0 4px 12px rgba(30,90,138,0.4) !important;
+            background: linear-gradient(135deg, #1D3F6E 0%, #0B2545 100%) !important;
+            border-color: #0B2545 !important;
+            box-shadow: 0 4px 12px rgba(29,63,110,0.4) !important;
         }
         [data-testid="stSidebar"] .stRadio > div[role="radiogroup"] > label:has(input:checked) p,
         [data-testid="stSidebar"] .stRadio > div[role="radiogroup"] > label:has(input:checked) span {
@@ -273,7 +273,7 @@ _css_render("""
         }
         /* Info user di bawah sidebar */
         [data-testid="stSidebar"] [data-testid="stMarkdown"] div {
-            color: #0A3B5E !important;
+            color: #0B2545 !important;
         }
     }
 
@@ -289,14 +289,14 @@ _css_render("""
         background: #F1F5F9 !important; border-color: #CBD5E1 !important;
     }
     .main .stRadio > div[role="radiogroup"] > label:has(input:checked) {
-        background: #1E5A8A !important; color: white !important; border-color: #1E5A8A !important;
+        background: #1D3F6E !important; color: white !important; border-color: #1D3F6E !important;
     }
     .main .stRadio > div[role="radiogroup"] > label > div:first-child {display: none !important;}
     .main .stRadio > div[role="radiogroup"] > label > div:last-child p {color: inherit !important; margin: 0;}
 
     /* Judul halaman */
     .page-title {
-        color: #0A3B5E; font-size: 1.75rem; font-weight: 700;
+        color: #0B2545; font-size: 1.75rem; font-weight: 700;
         margin: 0 0 0.3rem 0; letter-spacing: -0.02em;
     }
     .page-subtitle {
@@ -313,7 +313,7 @@ _css_render("""
     .metrik-kecil::before {
         content: ''; position: absolute; top: 0; left: 0;
         width: 100%; height: 3px;
-        background: linear-gradient(90deg, #1E5A8A, #3B82F6);
+        background: linear-gradient(90deg, #1D3F6E, #2F5D8C);
     }
     .metrik-kecil:hover {
         box-shadow: 0 4px 12px rgba(0,0,0,0.05);
@@ -324,7 +324,7 @@ _css_render("""
         text-transform: uppercase; letter-spacing: 0.4px;
     }
     .metrik-kecil-nilai {
-        font-size: 1.5rem; font-weight: 700; color: #0A3B5E;
+        font-size: 1.5rem; font-weight: 700; color: #0B2545;
         margin-top: 0.3rem; line-height: 1.1;
     }
     .metrik-kecil-sub {color: #94A3B8; font-size: 0.78rem; margin-top: 0.2rem;}
@@ -340,9 +340,9 @@ _css_render("""
         content: ''; position: absolute; top: 0; left: 0;
         width: 4px; height: 100%;
     }
-    .kartu-app.ig::before {background: #8B5CF6;}
-    .kartu-app.tt::before {background: #14B8A6;}
-    .kartu-app.x::before {background: #1E3A5F;}
+    .kartu-app.ig::before {background: #5B6B7F;}
+    .kartu-app.tt::before {background: #5B7DA3;}
+    .kartu-app.x::before {background: #9AA8B8;}
     .kartu-app:hover {box-shadow: 0 6px 20px rgba(0,0,0,0.06); transform: translateY(-2px);}
     .kartu-app-nama {font-size: 1.4rem; font-weight: 700; margin: 0;}
     .kartu-app-pct {font-size: 2.6rem; font-weight: 800; margin: 0.9rem 0 0.1rem 0; line-height: 1; letter-spacing: -0.02em;}
@@ -357,7 +357,7 @@ _css_render("""
         margin-bottom: 1rem;
     }
     .kartu-judul {
-        color: #0A3B5E; font-weight: 700; font-size: 1.05rem;
+        color: #0B2545; font-weight: 700; font-size: 1.05rem;
         margin-bottom: 1rem; letter-spacing: -0.01em;
     }
     /* st.container(border=True) distyling seperti .kartu */
@@ -373,25 +373,25 @@ _css_render("""
     .insight {display: flex; gap: 0.7rem; padding: 0.4rem 0; align-items: flex-start;}
     .insight-dot {
         width: 8px; height: 8px; border-radius: 50%;
-        background: linear-gradient(135deg, #1E5A8A, #3B82F6);
+        background: linear-gradient(135deg, #1D3F6E, #2F5D8C);
         margin-top: 0.5rem; flex-shrink: 0;
     }
     .insight-text {font-size: 0.93rem; color: #334155; line-height: 1.6;}
 
     /* Banner insight kuning */
     .banner-insight {
-        background: linear-gradient(135deg, #FEF9E7 0%, #FFF4D0 100%);
-        border: 1px solid #FDE68A;
-        color: #78350F; padding: 1rem 1.2rem;
+        background: linear-gradient(135deg, #F3F5F8 0%, #E9EEF5 100%);
+        border: 1px solid #CFDAE6;
+        color: #13315C; padding: 1rem 1.2rem;
         border-radius: 10px; margin: 1rem 0;
         font-size: 0.93rem;
     }
-    .banner-insight b {color: #0A3B5E;}
+    .banner-insight b {color: #0B2545;}
 
     /* Info box biru */
     .info-biru {
-        background: #EFF6FF; border: 1px solid #BFDBFE;
-        color: #1E40AF; padding: 0.9rem 1.1rem;
+        background: #EEF2F7; border: 1px solid #CFDAE6;
+        color: #1D3F6E; padding: 0.9rem 1.1rem;
         border-radius: 10px; margin: 1rem 0; font-size: 0.92rem;
     }
 
@@ -401,14 +401,14 @@ _css_render("""
     }
     .login-logo {
         width: 54px; height: 54px; border-radius: 14px;
-        background: linear-gradient(135deg, #1E5A8A 0%, #0A3B5E 100%);
+        background: linear-gradient(135deg, #1D3F6E 0%, #0B2545 100%);
         display: inline-flex; align-items: center; justify-content: center;
         color: white; font-size: 1.6rem;
-        box-shadow: 0 8px 20px rgba(30,90,138,0.25);
+        box-shadow: 0 8px 20px rgba(29,63,110,0.25);
         margin-bottom: 0.7rem;
     }
     .login-title {
-        color: #0A3B5E; text-align: center; font-size: 1.55rem;
+        color: #0B2545; text-align: center; font-size: 1.55rem;
         font-weight: 800; margin: 0 0 0.3rem 0; letter-spacing: -0.02em;
     }
     .login-subtitle {
@@ -429,11 +429,11 @@ _css_render("""
     button[data-testid="baseButton-primaryFormSubmit"],
     button[data-testid*="primaryForm"],
     form button[type="submit"] {
-        background: linear-gradient(135deg, #1E5A8A 0%, #0A3B5E 100%) !important;
-        background-color: #1E5A8A !important;
+        background: linear-gradient(135deg, #1D3F6E 0%, #0B2545 100%) !important;
+        background-color: #1D3F6E !important;
         border: none !important;
         color: #FFFFFF !important;
-        box-shadow: 0 2px 8px rgba(30,90,138,0.2);
+        box-shadow: 0 2px 8px rgba(29,63,110,0.2);
     }
     .stButton > button[kind="primary"]:hover,
     .stForm button[kind="primaryFormSubmit"]:hover,
@@ -442,9 +442,9 @@ _css_render("""
     .stFormSubmitButton button:hover,
     button[data-testid="baseButton-primaryFormSubmit"]:hover,
     form button[type="submit"]:hover {
-        background: linear-gradient(135deg, #0A3B5E 0%, #062843 100%) !important;
-        background-color: #0A3B5E !important;
-        box-shadow: 0 4px 14px rgba(30,90,138,0.3);
+        background: linear-gradient(135deg, #0B2545 0%, #081B33 100%) !important;
+        background-color: #0B2545 !important;
+        box-shadow: 0 4px 14px rgba(29,63,110,0.3);
         transform: translateY(-1px);
         color: #FFFFFF !important;
     }
@@ -491,13 +491,13 @@ _css_render("""
         font-size: 0.9rem;
     }
     .stTextInput input:focus {
-        border-color: #1E5A8A !important;
-        box-shadow: 0 0 0 3px rgba(30,90,138,0.1) !important;
+        border-color: #1D3F6E !important;
+        box-shadow: 0 0 0 3px rgba(29,63,110,0.1) !important;
     }
 
     /* Tabel st.table */
     .stTable thead tr th {
-        background: #F1F5F9; color: #0A3B5E;
+        background: #F1F5F9; color: #0B2545;
         font-weight: 700; font-size: 0.82rem;
         text-transform: uppercase; letter-spacing: 0.3px;
     }
@@ -532,7 +532,7 @@ _css_render("""
     .riwayat-tbl th:nth-child(8), .riwayat-tbl td:nth-child(8) {width: auto;}   /* Catatan */
     .riwayat-tbl thead th {
         background: #F1F5F9;
-        color: #0A3B5E;
+        color: #0B2545;
         font-weight: 700;
         font-size: 0.75rem;
         text-transform: uppercase;
@@ -559,7 +559,7 @@ _css_render("""
     }
     .riwayat-tbl tbody td.r-num {text-align: right;}
     .riwayat-tbl tbody tr:nth-child(even) {background: #FAFBFC;}
-    .riwayat-tbl tbody tr:hover {background: #F8FAFC;}
+    .riwayat-tbl tbody tr:hover {background: #F4F6F9;}
 
     /* Mobile: ukuran lebih kecil tapi tetap nowrap */
     @media (max-width: 768px) {
@@ -585,8 +585,8 @@ _css_render("""
         font-weight: 600; font-size: 0.95rem;
     }
     .stTabs [aria-selected="true"] {
-        color: #1E5A8A !important;
-        border-bottom: 2px solid #1E5A8A !important;
+        color: #1D3F6E !important;
+        border-bottom: 2px solid #1D3F6E !important;
     }
 
     /* Hilangkan default label jarak */
@@ -596,6 +596,87 @@ _css_render("""
     }
     </style>
 """)
+
+_css_render("""
+<style>
+/* ===== Tema korporat (override) ===== */
+.stApp {background:#F4F6F9 !important;}
+.block-container {padding-top:2.6rem !important;}
+[data-testid="stSidebar"] [role="radiogroup"] label > div:first-child,
+[data-testid="stSidebar"] [role="radiogroup"] label [data-testid="stRadioIcon"],
+[data-testid="stSidebar"] [role="radiogroup"] input[type="radio"],
+[data-testid="stSidebar"] [data-testid="stRadioOption"] > div > div:first-child:not([data-testid]) {display:none !important;}
+/* Sidebar navy */
+[data-testid="stSidebar"], [data-testid="stSidebar"] > div {
+    background:linear-gradient(180deg,#0B2545 0%,#13315C 100%) !important;
+    border-right:none !important;
+}
+[data-testid="stSidebar"] * {color:#E6ECF3 !important;}
+[data-testid="stSidebar"] .stRadio > div[role="radiogroup"] > label {
+    background:transparent !important; border:none !important; border-radius:6px !important;
+    border-left:3px solid transparent !important; padding:0.55rem 0.8rem !important; margin:1px 0 !important;
+}
+[data-testid="stSidebar"] .stRadio > div[role="radiogroup"] > label p {color:#C9D4E2 !important; font-weight:500 !important;}
+[data-testid="stSidebar"] .stRadio > div[role="radiogroup"] > label:hover {background:rgba(255,255,255,0.06) !important;}
+[data-testid="stSidebar"] .stRadio > div[role="radiogroup"] > label:has(input:checked) {
+    background:rgba(255,255,255,0.10) !important; border-left:3px solid #8FA3BA !important; box-shadow:none !important;
+}
+[data-testid="stSidebar"] .stRadio > div[role="radiogroup"] > label:has(input:checked) p {color:#FFFFFF !important; font-weight:700 !important;}
+[data-testid="stSidebar"] .stButton button {
+    background:transparent !important; border:1px solid rgba(255,255,255,0.35) !important; color:#FFFFFF !important;
+}
+[data-testid="stSidebar"] .stButton button:hover {background:rgba(255,255,255,0.10) !important;}
+[data-testid="stSidebar"] .stButton button p {color:#FFFFFF !important;}
+@media (prefers-color-scheme: dark) {
+    [data-testid="stSidebar"], [data-testid="stSidebar"] > div {background:linear-gradient(180deg,#0B2545 0%,#13315C 100%) !important;}
+    [data-testid="stSidebar"] * {color:#E6ECF3 !important;}
+}
+@media (max-width: 768px) {
+    [data-testid="stSidebar"], [data-testid="stSidebar"] > div {background:linear-gradient(180deg,#0B2545 0%,#13315C 100%) !important;}
+    [data-testid="stSidebar"] .stRadio > div[role="radiogroup"] > label p,
+    [data-testid="stSidebar"] .stRadio > div[role="radiogroup"] > label span {color:#E6ECF3 !important;}
+    [data-testid="stSidebar"] .stRadio > div[role="radiogroup"] > label:has(input:checked) {background:rgba(255,255,255,0.12) !important;}
+    .hdr-meta {display:none !important;}
+    .login-brand {min-height:auto !important; padding:1.3rem 1.2rem !important;}
+    .login-brand .lb-list {display:none !important;}
+}
+[data-testid="stSidebar"] .stRadio, [data-testid="stSidebar"] .stRadio > div, [data-testid="stSidebar"] [data-testid="stRadio"] > div {width:100% !important;}
+button:disabled, button[disabled] {opacity:0.45 !important; cursor:not-allowed !important;}
+[data-testid="stSidebar"] [role="radiogroup"] {width:100% !important; display:flex !important; flex-direction:column !important;}
+[data-testid="stSidebar"] [data-testid="stRadioOption"] {
+    display:flex !important; width:100% !important; box-sizing:border-box !important; border-radius:6px !important; border-left:3px solid transparent !important;
+    padding:0.55rem 0.8rem !important; margin:1px 0 !important;
+}
+[data-testid="stSidebar"] [data-testid="stRadioOption"] p {color:#C9D4E2 !important; font-weight:500 !important;}
+[data-testid="stSidebar"] [data-testid="stRadioOption"]:hover {background:rgba(255,255,255,0.06) !important;}
+[data-testid="stSidebar"] [data-testid="stRadioOption"][data-selected="true"],
+[data-testid="stSidebar"] [data-testid="stRadioOption"]:has(input:checked) {
+    background:rgba(255,255,255,0.10) !important; border-left:3px solid #8FA3BA !important;
+}
+[data-testid="stSidebar"] [data-testid="stRadioOption"][data-selected="true"] p,
+[data-testid="stSidebar"] [data-testid="stRadioOption"]:has(input:checked) p {color:#FFFFFF !important; font-weight:700 !important;}
+.banner-insight {padding:0.75rem 1rem !important; margin:0.2rem 0 0.9rem 0 !important;}
+/* Kartu konten: sudut tegas, bayangan halus */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background:#FFFFFF !important; border-radius:8px !important; border:1px solid #DCE3EB !important;
+    box-shadow:0 1px 2px rgba(11,37,69,0.06) !important;
+}
+/* Tombol utama */
+.stButton button[kind="primary"], .stFormSubmitButton button, [data-testid="baseButton-primary"],
+[data-testid="stBaseButton-primary"] {
+    background:#1D3F6E !important; border:1px solid #1D3F6E !important; border-radius:6px !important; color:#FFFFFF !important;
+}
+.stButton button[kind="primary"]:hover, .stFormSubmitButton button:hover {background:#0B2545 !important;}
+/* Tab */
+.stTabs [data-baseweb="tab-list"] {border-bottom:2px solid #DCE3EB !important; gap:4px;}
+.stTabs [aria-selected="true"] {color:#1D3F6E !important; font-weight:700 !important;}
+.stTabs [data-baseweb="tab-highlight"] {background:#1D3F6E !important;}
+/* Banner insight korporat */
+.banner-insight {background:#FFFFFF !important; border:1px solid #DCE3EB !important; border-left:4px solid #1D3F6E !important;
+    border-radius:6px !important; color:#1F2D3D !important;}
+</style>
+""")
+
 
 
 # ---------------------------------------------------------------------------
@@ -1043,19 +1124,35 @@ def daftar_pengguna() -> pd.DataFrame:
 # Komponen
 # ---------------------------------------------------------------------------
 def page_title(judul: str, subjudul: str = "") -> None:
+    user = st.session_state.get("user") or {}
+    try:
+        tgl = ringkasan_global()["tanggal_terbaru"]
+        tgl_str = tgl.strftime("%d/%m/%Y") if pd.notna(tgl) else "-"
+    except Exception:
+        tgl_str = "-"
+    meta = ""
+    if user:
+        meta = (
+            f'<div class="hdr-meta" style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap;">'
+            f'<span style="background:#EEF2F7; color:#1D3F6E; border-radius:4px; padding:0.25rem 0.6rem; font-size:0.78rem; font-weight:600;">'
+            f'Data s.d. {tgl_str}</span>'
+            f'<span style="background:#0B2545; color:#FFFFFF; border-radius:4px; padding:0.25rem 0.6rem; font-size:0.78rem; font-weight:600;">'
+            f'{user.get("username", "")} · {user.get("role", "")}</span></div>'
+        )
     st.markdown(
-        f'<div style="color:#0A3B5E; font-size:1.75rem; font-weight:700; '
-        f'margin:0 0 0.3rem 0; letter-spacing:-0.02em;">{judul}</div>',
+        f'<div style="display:flex; justify-content:space-between; align-items:flex-end; gap:1rem; flex-wrap:wrap; '
+        f'border-bottom:2px solid #DCE3EB; padding:0.4rem 0 0.8rem 0; margin-bottom:1.2rem;">'
+        f'<div>'
+        f'<div style="color:#8A97A8; font-size:0.72rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase;">'
+        f'Dashboard Analisis Sentimen &rsaquo; {judul}</div>'
+        f'<div style="color:#0B2545; font-size:1.6rem; font-weight:800; letter-spacing:-0.01em; margin-top:0.15rem;">{judul}</div>'
+        + (f'<div style="color:#5B6B7F; font-size:0.9rem; margin-top:0.1rem;">{subjudul}</div>' if subjudul else '')
+        + f'</div>{meta}</div>',
         unsafe_allow_html=True,
     )
-    if subjudul:
-        st.markdown(
-            f'<div style="color:#64748B; font-size:0.95rem; margin-bottom:1.2rem;">{subjudul}</div>',
-            unsafe_allow_html=True,
-        )
 
 
-def metrik_kecil(label: str, nilai: str, sub: str = "", warna_aksen: str = "#1E5A8A", ikon: str = "") -> None:
+def metrik_kecil(label: str, nilai: str, sub: str = "", warna_aksen: str = "#1D3F6E", ikon: str = "") -> None:
     # Inline style supaya pasti applied walau CSS class tidak loading
     bg_tint = warna_aksen + "15"  # tint muda (hex alpha)
     ikon_html = (
@@ -1066,13 +1163,13 @@ def metrik_kecil(label: str, nilai: str, sub: str = "", warna_aksen: str = "#1E5
         if ikon else ""
     )
     st.markdown(
-        f'<div style="background:#FFFFFF; padding:1rem 1.1rem; border-radius:12px; '
-        f'border:1px solid #E2E8F0; position:relative; overflow:hidden; '
-        f'border-top:4px solid {warna_aksen}; margin-bottom:0.5rem;">'
+        f'<div style="background:#FFFFFF; padding:0.95rem 1.1rem; border-radius:8px; '
+        f'border:1px solid #DCE3EB; position:relative; overflow:hidden; '
+        f'border-left:5px solid {warna_aksen}; margin-bottom:0.5rem; box-shadow:0 1px 2px rgba(11,37,69,0.06);">'
         f'{ikon_html}'
         f'<div style="color:#64748B; font-size:0.73rem; font-weight:600; '
         f'text-transform:uppercase; letter-spacing:0.4px;">{label}</div>'
-        f'<div style="font-size:1.5rem; font-weight:700; color:{warna_aksen}; '
+        f'<div style="font-size:1.5rem; font-weight:800; color:#0B2545; '
         f'margin-top:0.3rem; line-height:1.1;">{nilai}</div>'
         f'<div style="color:#94A3B8; font-size:0.78rem; margin-top:0.2rem;">{sub or "&nbsp;"}</div>'
         f'</div>',
@@ -1118,8 +1215,8 @@ def kartu(judul: str = ""):
     with st.container(border=True):
         if judul:
             st.markdown(
-                f'<div style="color:#0A3B5E; font-weight:700; font-size:1.05rem; '
-                f'margin-bottom:1rem; letter-spacing:-0.01em;">{judul}</div>',
+                f'<div style="color:#0B2545; font-weight:700; font-size:1rem; '
+                f'margin-bottom:0.9rem; padding-left:0.6rem; border-left:3px solid #1D3F6E;">{judul}</div>',
                 unsafe_allow_html=True,
             )
         yield
@@ -1138,6 +1235,20 @@ def info_biru(teks: str) -> None:
     st.markdown(f'<div class="info-biru">{teks}</div>', unsafe_allow_html=True)
 
 
+
+def flash(jenis: str, pesan: str) -> None:
+    """Simpan pesan agar tetap tampil setelah st.rerun()."""
+    st.session_state.setdefault("_flash", []).append((jenis, pesan))
+
+
+def tampilkan_flash() -> None:
+    for jenis, pesan in st.session_state.pop("_flash", []):
+        if jenis == "success": st.success(pesan)
+        elif jenis == "error": st.error(pesan)
+        elif jenis == "warning": st.warning(pesan)
+        else: info_biru(pesan)
+
+
 def banner_insight(teks_html: str) -> None:
     st.markdown(f'<div class="banner-insight">{teks_html}</div>', unsafe_allow_html=True)
 
@@ -1148,46 +1259,64 @@ def banner_insight(teks_html: str) -> None:
 def halaman_ringkasan() -> None:
     page_title("Ringkasan Insight Utama", "Pantauan sentimen pengguna aplikasi media sosial")
     data = ringkasan_global()
-    tgl_str = data["tanggal_terbaru"].strftime("%Y-%m-%d") if pd.notna(data["tanggal_terbaru"]) else "-"
+    tgl_str = data["tanggal_terbaru"].strftime("%d/%m/%Y") if pd.notna(data["tanggal_terbaru"]) else "-"
 
     k1, k2, k3, k4 = st.columns(4)
     with k1:
         metrik_kecil("Total ulasan dianalisis",
                      f"{data['total']:,}".replace(",", "."),
                      f"{data['jumlah_aplikasi']} aplikasi",
-                     warna_aksen="#1E5A8A")
+                     warna_aksen="#1D3F6E")
     with k2:
         metrik_kecil("Rata-rata sentimen positif",
                      f"{data['positif_pct']:.1f}%".replace(".", ","),
                      "dari seluruh ulasan",
-                     warna_aksen="#10B981")
+                     warna_aksen="#2F5D8C")
     with k3:
         metrik_kecil("Model terbaik", "SVM",
                      "berdasarkan macro-F1",
-                     warna_aksen="#8B5CF6")
+                     warna_aksen="#5B6B7F")
     with k4:
         metrik_kecil("Data terakhir", tgl_str,
                      "tanggal ulasan terbaru",
-                     warna_aksen="#F59E0B")
+                     warna_aksen="#5B6B7F")
 
     st.markdown("<div style='height:0.8rem'></div>", unsafe_allow_html=True)
 
     rincian = data["rincian"]
-    cols = st.columns(len(data["aplikasi"]))
-    for i, app in enumerate(data["aplikasi"]):
-        sub = rincian[rincian["aplikasi"] == app]
-        positif = int(sub[sub["label"] == "Positif"]["jumlah"].sum())
-        negatif = int(sub[sub["label"] == "Negatif"]["jumlah"].sum())
-        total = int(sub["total_app"].max()) if not sub.empty else (positif + negatif)
-        with cols[i]: kartu_aplikasi(app, positif, negatif, total)
-
-    st.markdown("<div style='height:0.6rem'></div>", unsafe_allow_html=True)
-
-    col_bar, col_pie = st.columns([1.1, 1])
     pos_app = rincian[rincian["label"] == "Positif"].copy()
     pos_app["pct"] = (pos_app["jumlah"] / pos_app["total_app"] * 100).round(1)
     pos_app = pos_app.sort_values("aplikasi")
 
+    with kartu("Insight Utama"):
+        if len(pos_app) >= 1:
+            tgi = pos_app.sort_values("pct", ascending=False).iloc[0]
+            trd = pos_app.sort_values("pct", ascending=True).iloc[0]
+            t1 = f"{tgi['pct']:.1f}%".replace(".", ",")
+            t2 = f"{trd['pct']:.1f}%".replace(".", ",")
+            st.markdown(
+                f'<div class="insight"><div class="insight-dot"></div>'
+                f'<div class="insight-text"><b>{tgi["aplikasi"]}</b> memiliki proporsi sentimen positif tertinggi '
+                f'({t1}), sedangkan <b>{trd["aplikasi"]}</b> terendah ({t2}).</div></div>',
+                unsafe_allow_html=True,
+            )
+        perf = performa_semua()
+        for app in data["aplikasi"]:
+            sub_app = perf[perf["aplikasi"] == app].sort_values("macro_f1", ascending=False)
+            if not sub_app.empty:
+                tb = sub_app.iloc[0]
+                f1 = f"{tb['macro_f1']:.4f}".replace(".", ",")
+                st.markdown(
+                    f'<div class="insight"><div class="insight-dot"></div>'
+                    f'<div class="insight-text">Pada <b>{app}</b>, model terbaik adalah <b>{tb["model"]}</b> (macro-F1 {f1}).</div></div>',
+                    unsafe_allow_html=True,
+                )
+
+
+# ---------------------------------------------------------------------------
+# Halaman: Perbandingan Sentimen
+# ---------------------------------------------------------------------------
+    col_bar, col_pie = st.columns([1.1, 1])
     with col_bar:
         with kartu("Persentase Sentimen Positif per Aplikasi"):
             warna_app = [warna_aplikasi(a) for a in pos_app["aplikasi"]]
@@ -1224,34 +1353,17 @@ def halaman_ringkasan() -> None:
             )
             st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
 
-    with kartu("Insight Utama"):
-        if len(pos_app) >= 1:
-            tgi = pos_app.sort_values("pct", ascending=False).iloc[0]
-            trd = pos_app.sort_values("pct", ascending=True).iloc[0]
-            t1 = f"{tgi['pct']:.1f}%".replace(".", ",")
-            t2 = f"{trd['pct']:.1f}%".replace(".", ",")
-            st.markdown(
-                f'<div class="insight"><div class="insight-dot"></div>'
-                f'<div class="insight-text"><b>{tgi["aplikasi"]}</b> memiliki proporsi sentimen positif tertinggi '
-                f'({t1}), sedangkan <b>{trd["aplikasi"]}</b> terendah ({t2}).</div></div>',
-                unsafe_allow_html=True,
-            )
-        perf = performa_semua()
-        for app in data["aplikasi"]:
-            sub_app = perf[perf["aplikasi"] == app].sort_values("macro_f1", ascending=False)
-            if not sub_app.empty:
-                tb = sub_app.iloc[0]
-                f1 = f"{tb['macro_f1']:.4f}".replace(".", ",")
-                st.markdown(
-                    f'<div class="insight"><div class="insight-dot"></div>'
-                    f'<div class="insight-text">Pada <b>{app}</b>, model terbaik adalah <b>{tb["model"]}</b> (macro-F1 {f1}).</div></div>',
-                    unsafe_allow_html=True,
-                )
+    st.markdown('<div style="color:#0B2545; font-weight:700; font-size:1rem; margin:0.6rem 0 0.6rem 0; padding-left:0.6rem; border-left:3px solid #1D3F6E;">Rincian per Aplikasi</div>', unsafe_allow_html=True)
+    cols = st.columns(len(data["aplikasi"]))
+    for i, app in enumerate(data["aplikasi"]):
+        sub = rincian[rincian["aplikasi"] == app]
+        positif = int(sub[sub["label"] == "Positif"]["jumlah"].sum())
+        negatif = int(sub[sub["label"] == "Negatif"]["jumlah"].sum())
+        total = int(sub["total_app"].max()) if not sub.empty else (positif + negatif)
+        with cols[i]: kartu_aplikasi(app, positif, negatif, total)
 
 
-# ---------------------------------------------------------------------------
-# Halaman: Perbandingan Sentimen
-# ---------------------------------------------------------------------------
+
 def halaman_sentimen() -> None:
     page_title("Perbandingan Sentimen", "Analisis proporsi sentimen antar aplikasi dan selang waktu")
     data = ringkasan_global()
@@ -1319,18 +1431,18 @@ def halaman_sentimen() -> None:
     kolom_kpi = st.columns(4 if ada_banyak_app else 3)
     with kolom_kpi[0]:
         metrik_kecil("Total ulasan", _fmt_angka(total_f),
-                     f"{app_kpi}, {periode_kpi}", warna_aksen="#1E5A8A")
+                     f"{app_kpi}, {periode_kpi}", warna_aksen="#1D3F6E")
     with kolom_kpi[1]:
         metrik_kecil("Sentimen positif", _fmt_pct(pos_pct_f),
-                     f"{_fmt_angka(pos_f)} ulasan", warna_aksen="#10B981")
+                     f"{_fmt_angka(pos_f)} ulasan", warna_aksen="#2F5D8C")
     with kolom_kpi[2]:
         metrik_kecil("Sentimen negatif", _fmt_pct(neg_pct_f),
-                     f"{_fmt_angka(neg_f)} ulasan", warna_aksen="#EF4444")
+                     f"{_fmt_angka(neg_f)} ulasan", warna_aksen="#A8875A")
     if ada_banyak_app:
         with kolom_kpi[3]:
             top = pivot.sort_values("Pos_pct", ascending=False).iloc[0]
             metrik_kecil("Paling positif", str(top["aplikasi"]),
-                         f"{_fmt_pct(float(top['Pos_pct']))} positif", warna_aksen="#8B5CF6")
+                         f"{_fmt_pct(float(top['Pos_pct']))} positif", warna_aksen="#5B6B7F")
     st.markdown("<div style='height:0.6rem'></div>", unsafe_allow_html=True)
 
     if len(pivot) >= 2:
@@ -1465,10 +1577,10 @@ def halaman_sentimen() -> None:
                     # Palette: CNB pakai nuansa biru, SVM pakai nuansa orange
                     # Positif = warna terang/soft, Negatif = warna gelap/tua
                     palette = {
-                        ("CNB", "Positif"): "#60A5FA",   # biru muda
-                        ("CNB", "Negatif"): "#1E40AF",   # biru tua
-                        ("SVM", "Positif"): "#FB923C",   # orange muda
-                        ("SVM", "Negatif"): "#9A3412",   # orange tua
+                        ("CNB", "Positif"): "#6C8EB5",   # biru muda
+                        ("CNB", "Negatif"): "#1D3F6E",   # biru tua
+                        ("SVM", "Positif"): "#C4A574",   # orange muda
+                        ("SVM", "Negatif"): "#6E5735",   # orange tua
                     }
 
                     for mdl in model_list:
@@ -1537,7 +1649,7 @@ def halaman_sentimen() -> None:
                             insight_html += f"<li><b>{app_n}</b>: {parts} positif.</li>"
                     insight_html += "</ul>"
                     st.markdown(
-                        f'<div style="padding:0.8rem 1rem; background:#F8FAFC; border-left:4px solid #1E5A8A; border-radius:8px; margin-top:0.8rem;">'
+                        f'<div style="padding:0.8rem 1rem; background:#F4F6F9; border-left:4px solid #1D3F6E; border-radius:8px; margin-top:0.8rem;">'
                         f'<div style="color:#64748B; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.5px; font-weight:600; margin-bottom:0.3rem;">📊 Insight Perbandingan</div>'
                         f'{insight_html}'
                         f'</div>',
@@ -1562,7 +1674,7 @@ def halaman_sentimen() -> None:
         unduh[["Positif", "Negatif", "Total"]] = unduh[["Positif", "Negatif", "Total"]].astype(int)
         unduh["% Positif"] = unduh["% Positif"].round(1)
         st.download_button(
-            label="⬇️ Unduh Rincian (CSV)",
+            label="Unduh Rincian (CSV)",
             data=unduh.to_csv(index=False).encode("utf-8"),
             file_name="rincian_sentimen.csv",
             mime="text/csv",
@@ -1589,11 +1701,11 @@ def render_cm_mini(tp, fn, fp, tn, judul, acc):
     pct_fn_s = f"{pct_fn:.1f}%".replace(".", ",")
     pct_fp_s = f"{pct_fp:.1f}%".replace(".", ",")
     pct_tn_s = f"{pct_tn:.1f}%".replace(".", ",")
-    cell_benar = "background:linear-gradient(135deg,#10B981,#059669); color:white;"
-    cell_salah = "background:linear-gradient(135deg,#1E5A8A,#0A3B5E); color:white;"
+    cell_benar = "background:#1D3F6E; color:white;"
+    cell_salah = "background:#DCE3EB; color:#1F2D3D;"
     html = (
         f'<div style="background:white; border:1px solid #E2E8F0; border-radius:10px; padding:0.9rem 1rem; margin-bottom:0.7rem;">'
-        f'<div style="color:#0A3B5E; font-weight:700; font-size:0.9rem;">{judul}</div>'
+        f'<div style="color:#0B2545; font-weight:700; font-size:0.9rem;">{judul}</div>'
         f'<div style="color:#64748B; font-size:0.74rem; margin-bottom:0.6rem;">Akurasi {acc_s} · total {total_s}</div>'
         '<table style="width:100%; border-collapse:separate; border-spacing:3px; font-family:Inter;">'
         '<tr>'
@@ -1602,11 +1714,11 @@ def render_cm_mini(tp, fn, fp, tn, judul, acc):
         '</tr>'
         '<tr>'
         '<td></td>'
-        '<td style="text-align:center; font-size:0.72rem; color:#0A3B5E; font-weight:600; padding:0.15rem;">Positif</td>'
-        '<td style="text-align:center; font-size:0.72rem; color:#0A3B5E; font-weight:600; padding:0.15rem;">Negatif</td>'
+        '<td style="text-align:center; font-size:0.72rem; color:#0B2545; font-weight:600; padding:0.15rem;">Positif</td>'
+        '<td style="text-align:center; font-size:0.72rem; color:#0B2545; font-weight:600; padding:0.15rem;">Negatif</td>'
         '</tr>'
         '<tr>'
-        '<td style="text-align:right; font-size:0.7rem; color:#0A3B5E; font-weight:600; padding-right:0.4rem;">Aktual<br>Positif</td>'
+        '<td style="text-align:right; font-size:0.7rem; color:#0B2545; font-weight:600; padding-right:0.4rem;">Aktual<br>Positif</td>'
         f'<td style="{cell_benar} text-align:center; padding:0.55rem 0.3rem; border-radius:6px;">'
         f'<div style="font-size:1rem; font-weight:700; line-height:1;">{tp_s}</div>'
         f'<div style="font-size:0.62rem; opacity:0.9; margin-top:0.15rem;">TP · {pct_tp_s}</div></td>'
@@ -1615,7 +1727,7 @@ def render_cm_mini(tp, fn, fp, tn, judul, acc):
         f'<div style="font-size:0.62rem; opacity:0.9; margin-top:0.15rem;">FN · {pct_fn_s}</div></td>'
         '</tr>'
         '<tr>'
-        '<td style="text-align:right; font-size:0.7rem; color:#0A3B5E; font-weight:600; padding-right:0.4rem;">Aktual<br>Negatif</td>'
+        '<td style="text-align:right; font-size:0.7rem; color:#0B2545; font-weight:600; padding-right:0.4rem;">Aktual<br>Negatif</td>'
         f'<td style="{cell_salah} text-align:center; padding:0.55rem 0.3rem; border-radius:6px;">'
         f'<div style="font-size:1rem; font-weight:700; line-height:1;">{fp_s}</div>'
         f'<div style="font-size:0.62rem; opacity:0.9; margin-top:0.15rem;">FP · {pct_fp_s}</div></td>'
@@ -1629,7 +1741,7 @@ def render_cm_mini(tp, fn, fp, tn, judul, acc):
 
 
 def _th_cell(label):
-    return f'<th style="padding:0.6rem 0.8rem; text-align:right; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.3px; color:#0A3B5E;">{label}</th>'
+    return f'<th style="padding:0.6rem 0.8rem; text-align:right; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.3px; color:#0B2545;">{label}</th>'
 
 
 def tampilkan_performa_app(app: str, perf: pd.DataFrame, df_metrik: pd.DataFrame) -> None:
@@ -1647,7 +1759,7 @@ def tampilkan_performa_app(app: str, perf: pd.DataFrame, df_metrik: pd.DataFrame
     with kartu(f"Metrik Evaluasi — {app}"):
         header = (
             '<tr style="background:#F1F5F9;">'
-            '<th style="padding:0.6rem 0.8rem; text-align:left; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.3px; color:#0A3B5E;">Algoritma</th>'
+            '<th style="padding:0.6rem 0.8rem; text-align:left; font-size:0.72rem; text-transform:uppercase; letter-spacing:0.3px; color:#0B2545;">Algoritma</th>'
             + _th_cell("Accuracy") + _th_cell("Precision") + _th_cell("Recall")
             + _th_cell("F1") + _th_cell("Macro-F1")
             + '</tr>'
@@ -1660,10 +1772,10 @@ def tampilkan_performa_app(app: str, perf: pd.DataFrame, df_metrik: pd.DataFrame
             is_max = (pd.notna(val)) and (val == max_per_kolom[kolom])
             if is_max:
                 extra_style = (
-                    "background:#FEF3C7; color:#047857; "
+                    "background:#E9EEF5; color:#1D3F6E; "
                     "font-weight:700; border-radius:4px;"
                 )
-                teks = f'{teks} 🏆'
+                teks = f'{teks} ▲'
             else:
                 extra_style = ""
             return teks, extra_style
@@ -1674,10 +1786,10 @@ def tampilkan_performa_app(app: str, perf: pd.DataFrame, df_metrik: pd.DataFrame
         baris = []
         for _, r in sub.iterrows():
             terbaik = r["model"] == model_terbaik
-            bg = "#ECFDF5" if terbaik else "transparent"
-            warna = "#064E3B" if terbaik else "#334155"
+            bg = "#EEF2F7" if terbaik else "transparent"
+            warna = "#13315C" if terbaik else "#334155"
             tebal = "font-weight:600;" if terbaik else ""
-            bintang = ' <span style="color:#F59E0B; font-size:1rem;">★</span>' if terbaik else ""
+            bintang = ' <span style="color:#5B6B7F; font-size:1rem;">★</span>' if terbaik else ""
 
             acc_t, acc_sty = _sel(r["accuracy"], "accuracy", _fmt)
             prec_t, prec_sty = _sel(r["precision_pos"], "precision_pos", _fmt)
@@ -1697,13 +1809,13 @@ def tampilkan_performa_app(app: str, perf: pd.DataFrame, df_metrik: pd.DataFrame
             )
         # --- Tabel versi mobile: dibalik (baris = metrik, kolom = algoritma) agar muat di layar HP ---
         model_urut = list(sub["model"])
-        th_m = 'padding:0.45rem 0.4rem; font-size:0.66rem; text-transform:uppercase; color:#0A3B5E; text-align:right;'
+        th_m = 'padding:0.45rem 0.4rem; font-size:0.66rem; text-transform:uppercase; color:#0B2545; text-align:right;'
         head_m = (
             '<tr style="background:#F1F5F9;">'
             f'<th style="{th_m} text-align:left;">Metrik</th>'
             + "".join(
                 f'<th style="{th_m}">{m}'
-                + (' <span style="color:#F59E0B;">★</span>' if m == model_terbaik else "")
+                + (' <span style="color:#5B6B7F;">★</span>' if m == model_terbaik else "")
                 + '</th>'
                 for m in model_urut
             )
@@ -1715,7 +1827,7 @@ def tampilkan_performa_app(app: str, perf: pd.DataFrame, df_metrik: pd.DataFrame
             sel = ""
             for _, r in sub.iterrows():
                 teks, sty = _sel(r[kol], kol, _fmt)
-                bg = "background:#ECFDF5;" if r["model"] == model_terbaik else ""
+                bg = "background:#EEF2F7;" if r["model"] == model_terbaik else ""
                 sel += (f'<td style="padding:0.45rem 0.4rem; border-top:1px solid #E2E8F0; '
                         f'text-align:right; white-space:nowrap; {bg} {sty}">{teks}</td>')
             baris_m.append(
@@ -1739,7 +1851,7 @@ def tampilkan_performa_app(app: str, perf: pd.DataFrame, df_metrik: pd.DataFrame
 
         # --- Caption penjelasan ---
         st.caption(
-            "🏆 = nilai tertinggi untuk metrik tersebut. "
+            "▲ = nilai tertinggi untuk metrik tersebut. "
             "★ pada baris = model terbaik secara keseluruhan (berdasarkan macro-F1)."
         )
     # Confusion matrix 2 model side by side (ukuran kecil)
@@ -1756,18 +1868,18 @@ def tampilkan_performa_app(app: str, perf: pd.DataFrame, df_metrik: pd.DataFrame
             acc = ((tp + tn) / total * 100) if total else 0.0
             with cols[idx]:
                 st.markdown(render_cm_mini(tp, fn, fp, tn, model_nama, acc), unsafe_allow_html=True)
-        st.caption("Sel hijau: prediksi benar (TP/TN). Sel biru: prediksi salah (FN/FP).")
+        st.caption("Sel biru tua: prediksi benar (TP/TN). Sel abu-abu: prediksi salah (FN/FP).")
 
     # Grafik macro-F1 khusus aplikasi ini
     with kartu(f"Perbandingan Macro-F1 — {app}"):
         fig = go.Figure()
         for _, r in sub.iterrows():
-            warna_bar = HD_DARK if "svm" in r["model"].lower() else "#93C5FD"
+            warna_bar = HD_DARK if "svm" in r["model"].lower() else "#A9BCD3"
             label = f"{r['macro_f1']:.4f}".replace(".", ",")
             fig.add_trace(go.Bar(
                 x=[r["model"]], y=[r["macro_f1"]],
                 marker_color=warna_bar, text=label, textposition="outside",
-                textfont=dict(size=12, family="Inter", color="#0A3B5E"),
+                textfont=dict(size=12, family="Inter", color="#0B2545"),
                 showlegend=False,
             ))
         fig.update_layout(
@@ -1789,7 +1901,7 @@ def tampilkan_performa_app(app: str, perf: pd.DataFrame, df_metrik: pd.DataFrame
     warna = warna_aplikasi(app)
     tambahan = (f" (selisih {selisih_s} vs {kedua['model']} {f1k})" if kedua is not None else "")
     st.markdown(
-        f'<div style="padding:1rem 1.2rem; margin-top:0.5rem; border-left:4px solid {warna}; background:#F8FAFC; border-radius:8px;">'
+        f'<div style="padding:1rem 1.2rem; margin-top:0.5rem; border-left:4px solid {warna}; background:#F4F6F9; border-radius:8px;">'
         f'<div style="color:#64748B; font-size:0.78rem; text-transform:uppercase; letter-spacing:0.5px; font-weight:600;">Rekomendasi Algoritma</div>'
         f'<div style="color:{HD_DARK}; font-weight:700; font-size:1.15rem; margin:0.3rem 0;">{tb["model"]} · macro-F1 {f1}</div>'
         f'<div style="color:#64748B; font-size:0.85rem;">Model terbaik untuk {app}{tambahan}.</div>'
@@ -1853,7 +1965,7 @@ def halaman_evaluasi() -> None:
 
     # Intro
     st.markdown(
-        '<div style="padding:0.9rem 1.2rem; background:#F0F9FF; border-left:4px solid #0284C7; border-radius:8px; margin-bottom:1rem;">'
+        '<div style="padding:0.9rem 1.2rem; background:#F1F4F8; border-left:4px solid #2F5D8C; border-radius:8px; margin-bottom:1rem;">'
         '<div style="color:#334155; font-size:0.88rem; line-height:1.55;">'
         'Halaman ini menyajikan <b>Top 10 Keluhan</b> dan <b>Top 10 Pujian</b> yang paling sering muncul pada ulasan pengguna, '
         'beserta <b>contoh ulasan asli</b>. Insight ini membantu memahami isu nyata yang dialami pengguna di setiap aplikasi.'
@@ -1873,7 +1985,7 @@ def halaman_evaluasi() -> None:
 
             # Top Keluhan (sentimen Negatif)
             with col1:
-                with kartu(f"🔴 Top Keluhan — {app}"):
+                with kartu(f"Top Keluhan — {app}"):
                     with st.spinner(f"Menganalisis keluhan {app}..."):
                         keluhan = analisis_keluhan_pujian(app, "Negatif", top_n=10)
                     if not keluhan:
@@ -1883,8 +1995,8 @@ def halaman_evaluasi() -> None:
                             jumlah_s = f"{item['jumlah']:,}".replace(",", ".")
                             st.markdown(
                                 f'<div style="padding:0.6rem 0.8rem; margin-bottom:0.5rem; '
-                                f'background:#FEF2F2; border-left:3px solid #DC2626; border-radius:6px;">'
-                                f'<div style="color:#991B1B; font-weight:700; font-size:0.9rem;">'
+                                f'background:#F6F2EC; border-left:3px solid #8A6E47; border-radius:6px;">'
+                                f'<div style="color:#6E5735; font-weight:700; font-size:0.9rem;">'
                                 f'{idx}. "{item["frasa"]}" <span style="color:#64748B; font-weight:400; font-size:0.75rem;">({jumlah_s} ulasan)</span>'
                                 f'</div>'
                                 f'</div>',
@@ -1897,7 +2009,7 @@ def halaman_evaluasi() -> None:
 
             # Top Pujian (sentimen Positif)
             with col2:
-                with kartu(f"🟢 Top Pujian — {app}"):
+                with kartu(f"Top Pujian — {app}"):
                     with st.spinner(f"Menganalisis pujian {app}..."):
                         pujian = analisis_keluhan_pujian(app, "Positif", top_n=10)
                     if not pujian:
@@ -1907,8 +2019,8 @@ def halaman_evaluasi() -> None:
                             jumlah_s = f"{item['jumlah']:,}".replace(",", ".")
                             st.markdown(
                                 f'<div style="padding:0.6rem 0.8rem; margin-bottom:0.5rem; '
-                                f'background:#ECFDF5; border-left:3px solid #059669; border-radius:6px;">'
-                                f'<div style="color:#064E3B; font-weight:700; font-size:0.9rem;">'
+                                f'background:#EEF2F7; border-left:3px solid #24496F; border-radius:6px;">'
+                                f'<div style="color:#13315C; font-weight:700; font-size:0.9rem;">'
                                 f'{idx}. "{item["frasa"]}" <span style="color:#64748B; font-weight:400; font-size:0.75rem;">({jumlah_s} ulasan)</span>'
                                 f'</div>'
                                 f'</div>',
@@ -1919,7 +2031,7 @@ def halaman_evaluasi() -> None:
                                     st.caption(f"• {s}")
 
     # Penjelasan
-    with st.expander("ℹ️ Bagaimana insight ini dihasilkan?"):
+    with st.expander("Bagaimana insight ini dihasilkan?"):
         st.markdown("""
 Insight di halaman ini dihasilkan dengan menganalisis **frasa 2-kata (bigram)** yang paling sering muncul:
 
@@ -1934,6 +2046,7 @@ Insight di halaman ini dihasilkan dengan menganalisis **frasa 2-kata (bigram)** 
 
 def halaman_admin(user: dict) -> None:
     page_title("Halaman Admin", "Unggah data ulasan baru dan kelola pengguna")
+    tampilkan_flash()
     # Tampilkan pesan error dari upload terakhir kalau ada
     if "last_upload_error" in st.session_state:
         st.error(st.session_state["last_upload_error"])
@@ -1946,14 +2059,14 @@ def halaman_admin(user: dict) -> None:
         if st.button("Bersihkan cache", use_container_width=True, help="Force refresh model + data cache"):
             st.cache_data.clear()
             st.cache_resource.clear()
-            st.success("Cache dibersihkan.")
+            flash("success", "Cache dibersihkan.")
             st.rerun()
     data = ringkasan_global()
 
     with kartu("Unggah Data Ulasan Baru"):
         st.caption("Unggah ulasan mentah hasil scraping (kolom wajib: content, score, at). Sistem memproses otomatis: preprocessing, pelabelan hybrid, dan prediksi dua model. Hanya ulasan yang tanggalnya setelah data terakhir aplikasi tersebut yang dimuat, maksimal 2.000 ulasan per unggahan.")
              # ===== Template CSV Download =====
-        with st.expander("📥 Unduh Template CSV (klik di sini)", expanded=False):
+        with st.expander("Unduh Template CSV (klik di sini)", expanded=False):
             st.caption("Unduh template terlebih dahulu untuk memastikan format kolom CSV sesuai dengan yang diterima sistem.")
             import io
             template_df = pd.DataFrame({
@@ -1968,7 +2081,7 @@ def halaman_admin(user: dict) -> None:
             csv_buffer = io.StringIO()
             template_df.to_csv(csv_buffer, index=False)
             st.download_button(
-                label="⬇️ Unduh Template CSV",
+                label="Unduh Template CSV",
                 data=csv_buffer.getvalue(),
                 file_name="template_unggah_ulasan.csv",
                 mime="text/csv",
@@ -2007,8 +2120,8 @@ def halaman_admin(user: dict) -> None:
         if riwayat.empty:
             st.info("Belum ada unggahan.")
         else:
-            warna_status = {"Selesai": "#059669", "Sebagian gagal": "#D97706",
-                            "Dibatalkan": "#94A3B8", "Diterima": "#1E5A8A",
+            warna_status = {"Selesai": "#24496F", "Sebagian gagal": "#5B6B7F",
+                            "Dibatalkan": "#94A3B8", "Diterima": "#1D3F6E",
                             "Tanpa data baru": "#64748B"}
             # Render tabel sebagai HTML murni supaya tetap horizontal di mobile
             # (pakai overflow-x auto biar bisa di-scroll menyamping)
@@ -2017,14 +2130,14 @@ def halaman_admin(user: dict) -> None:
                         .replace('>', '&gt;').replace('"', '&quot;'))
 
             # Gaya inline (tidak bergantung CSS global)
-            TH = ("background:#F1F5F9; color:#0A3B5E; font-weight:700; font-size:0.72rem; "
+            TH = ("background:#F1F5F9; color:#0B2545; font-weight:700; font-size:0.72rem; "
                   "text-transform:uppercase; letter-spacing:0.3px; text-align:left; "
                   "padding:0.6rem 0.75rem; border-bottom:1px solid #E2E8F0; white-space:nowrap;")
             TD = ("padding:0.55rem 0.75rem; border-bottom:1px solid #F1F5F9; vertical-align:middle; "
                   "white-space:nowrap; overflow:hidden; text-overflow:ellipsis;")
             TDM = ("padding:0.5rem 0.4rem; border-bottom:1px solid #F1F5F9; vertical-align:top; "
                    "font-size:0.8rem; overflow:hidden; text-overflow:ellipsis;")
-            THM = ("background:#F1F5F9; color:#0A3B5E; font-weight:700; font-size:0.66rem; "
+            THM = ("background:#F1F5F9; color:#0B2545; font-weight:700; font-size:0.66rem; "
                    "text-transform:uppercase; text-align:left; padding:0.5rem 0.4rem; "
                    "border-bottom:1px solid #E2E8F0;")
 
@@ -2098,7 +2211,7 @@ def halaman_admin(user: dict) -> None:
             aktif = riwayat[riwayat["status"] != "Dibatalkan"].copy()
             if not aktif.empty:
                 st.markdown(
-                    '<div style="margin-top:1.1rem; color:#0A3B5E; font-weight:600; '
+                    '<div style="margin-top:1.1rem; color:#0B2545; font-weight:600; '
                     'font-size:0.9rem;">Batalkan unggahan</div>',
                     unsafe_allow_html=True,
                 )
@@ -2125,7 +2238,7 @@ def halaman_admin(user: dict) -> None:
                             jumlah_baris=row.get("jumlah_baris"),
                         )
                         if sukses:
-                            st.success(pesan)
+                            flash("success", pesan)
                             riwayat_unggahan.clear()
                             ringkasan_global.clear()
                             performa_semua.clear()
@@ -2154,7 +2267,7 @@ def halaman_admin(user: dict) -> None:
             if submit:
                 ok, pesan = tambah_akun(u, p, r)
                 if ok:
-                    st.success(pesan); daftar_pengguna.clear(); st.rerun()
+                    flash("success", pesan); daftar_pengguna.clear(); st.rerun()
                 else: st.error(pesan)
         with tab2:
             if not pengguna.empty:
@@ -2167,7 +2280,7 @@ def halaman_admin(user: dict) -> None:
                     id_user = int(pengguna[pengguna["username"] == pilih]["id"].iloc[0])
                     ok, pesan = ubah_akun(id_user, p_baru, r_baru)
                     if ok:
-                        st.success(pesan); daftar_pengguna.clear(); st.rerun()
+                        flash("success", pesan); daftar_pengguna.clear(); st.rerun()
                     else: st.error(pesan)
         with tab3:
             if not pengguna.empty:
@@ -2178,7 +2291,7 @@ def halaman_admin(user: dict) -> None:
                         id_user = int(pengguna[pengguna["username"] == pilih]["id"].iloc[0])
                         ok, pesan = hapus_akun(id_user)
                         if ok:
-                            st.success(pesan); daftar_pengguna.clear(); st.rerun()
+                            flash("success", pesan); daftar_pengguna.clear(); st.rerun()
                         else: st.error(pesan)
                 else:
                     st.info("Tidak ada pengguna lain untuk dihapus.")
@@ -2336,8 +2449,8 @@ def _pastikan_tabel_ulasan() -> tuple:
 
 @st.cache_resource(show_spinner="Melatih model pada data yang ada (sekali per sesi)...")
 def latih_model_per_aplikasi(nama_aplikasi: str, cache_key: str = ""):
-    """cache_key bisa diubah untuk invalidate cache saat schema berubah."""
     """Latih TF-IDF + ComplementNB + LinearSVC dari data pelabelan yang sudah ada di DB.
+    cache_key bisa diubah untuk invalidate cache saat schema berubah.
     Return (vec, nb, svm). Kalau tabel ulasan tidak tersedia, return (None, None, None).
     """
     from sklearn.feature_extraction.text import TfidfVectorizer
@@ -2422,13 +2535,13 @@ def proses_unggahan(user: dict, aplikasi: str, berkas) -> None:
         else:
             df = pd.read_excel(berkas)
     except Exception as exc:
-        st.error(f"Berkas tidak dapat dibaca: {exc}"); return
+        flash("error", f"Berkas tidak dapat dibaca: {exc}"); return
 
     # Normalisasi nama kolom
     df.columns = [c.lower().strip() for c in df.columns]
     hilang = {"content", "score", "at"} - set(df.columns)
     if hilang:
-        st.error(f"Kolom wajib tidak lengkap: {', '.join(sorted(hilang))}."); return
+        flash("error", f"Kolom wajib tidak lengkap: {', '.join(sorted(hilang))}."); return
 
     n_awal = len(df)
     df = df[["content", "score", "at"]].copy()
@@ -2456,7 +2569,7 @@ def proses_unggahan(user: dict, aplikasi: str, berkas) -> None:
     n_baru = len(df)
 
     if n_baru == 0:
-        info_biru(f"Tidak ada ulasan baru. {n_awal} ulasan dilewati (periodenya sudah tercakup sampai {tgl_terakhir}).")
+        flash("info", f"Tidak ada ulasan baru. {n_awal} ulasan dilewati (periodenya sudah tercakup sampai {tgl_terakhir}).")
         try:
             eksekusi(
                 "INSERT INTO riwayat_pelatihan (waktu, id_user, aplikasi, berkas, jumlah_baris, status, catatan) "
@@ -2468,7 +2581,7 @@ def proses_unggahan(user: dict, aplikasi: str, berkas) -> None:
         return
 
     if n_baru > 2000:
-        st.error(f"Jumlah baris baru ({n_baru}) melebihi batas 2.000 per unggahan."); return
+        flash("error", f"Jumlah baris baru ({n_baru}) melebihi batas 2.000 per unggahan."); return
 
     # 4. Preprocessing
     prog = st.progress(0.0, text="Preprocessing teks...")
@@ -2483,7 +2596,7 @@ def proses_unggahan(user: dict, aplikasi: str, berkas) -> None:
     prog.progress(0.35, text="Pelabelan hybrid (InSet + rating + valence)...")
     pos_lex, neg_lex = _leksikon()
     if not pos_lex or not neg_lex:
-        st.error("File leksikon InSet tidak ditemukan. Pastikan folder 'data/' berisi inset_positive.tsv dan inset_negative.tsv di repo."); return
+        flash("error", "File leksikon InSet tidak ditemukan. Pastikan folder 'data/' berisi inset_positive.tsv dan inset_negative.tsv di repo."); return
     labels, sumber_label = [], []
     for teks_b, rating in zip(df["content_bersih"], df["score"]):
         lab, src = label_hybrid(teks_b, rating, pos_lex, neg_lex)
@@ -2503,14 +2616,14 @@ def proses_unggahan(user: dict, aplikasi: str, berkas) -> None:
     df_terpakai = df[df["label"].isin(["Positif", "Negatif"])].reset_index(drop=True)
     n_dipakai = len(df_terpakai)
     if n_dipakai == 0:
-        st.warning("Tidak ada ulasan yang bisa diproses.")
+        flash("warning", "Tidak ada ulasan yang bisa diproses.")
         return
 
     prog.progress(0.5, text=f"Melatih / memuat model untuk {aplikasi}...")
     # Deteksi tabel ulasan dulu (juga dipakai untuk insert nanti)
     nama_tabel_ulasan, kolom_teks_ulasan = _pastikan_tabel_ulasan()
     if nama_tabel_ulasan is None:
-        st.error("Tidak bisa menemukan atau membuat tabel 'ulasan' di database.")
+        flash("error", "Tidak bisa menemukan atau membuat tabel 'ulasan' di database.")
         return
     # Cache key berdasar schema aktual supaya auto-invalidate jika tabel berubah
     cache_key = f"{nama_tabel_ulasan}:{kolom_teks_ulasan}"
@@ -2518,7 +2631,7 @@ def proses_unggahan(user: dict, aplikasi: str, berkas) -> None:
     if vec is None:
         # Fallback: tabel ulasan tidak tersedia atau data latih kurang.
         # Pakai label hybrid sebagai prediksi dua model (artinya prediksi == label).
-        st.info("Model tidak dapat dilatih ulang (tabel teks ulasan tidak ditemukan). "
+        flash("info", "Model tidak dapat dilatih ulang (tabel teks ulasan tidak ditemukan). "
                 "Ulasan baru dimasukkan dengan label hybrid dipakai sebagai prediksi NB dan SVM.")
         pred_nb = df_terpakai["label"].tolist()
         pred_svm = df_terpakai["label"].tolist()
@@ -2535,7 +2648,7 @@ def proses_unggahan(user: dict, aplikasi: str, berkas) -> None:
     id_nb = next((v for k, v in model_map.items() if "complement" in k.lower() or ("naive" in k.lower() and "bayes" in k.lower())), None)
     id_svm = next((v for k, v in model_map.items() if "svm" in k.lower()), None)
     if id_nb is None or id_svm is None:
-        st.error(f"Model NB atau SVM tidak ditemukan di dim_model. Daftar: {list(model_map.keys())}"); return
+        flash("error", f"Model NB atau SVM tidak ditemukan di dim_model. Daftar: {list(model_map.keys())}"); return
 
     # Cache id_waktu per tanggal
     cache_waktu = {}
@@ -2588,70 +2701,68 @@ def proses_unggahan(user: dict, aplikasi: str, berkas) -> None:
         eksekusi("ALTER TABLE riwayat_pelatihan ADD COLUMN IF NOT EXISTS id_ulasan_akhir INT")
     except Exception: pass
 
-    conn = get_conn()
+    # Insert secara batch (sekali kirim ke database) supaya cepat.
+    # Sebelumnya tiap ulasan dikirim satu per satu + commit, sehingga 500 ulasan = ±2.000 kali bolak-balik ke Neon.
+    from psycopg2.extras import execute_values
+
     gagal = 0
     pesan_error_pertama = None
-    with conn.cursor() as cur:
-        for i, row in df_terpakai.iterrows():
-            id_label = sent_map.get(row["label"])
-            id_pred_nb_val = pred_nb[i] if isinstance(pred_nb[i], str) else str(pred_nb[i])
-            id_pred_svm_val = pred_svm[i] if isinstance(pred_svm[i], str) else str(pred_svm[i])
-            id_pred_nb = sent_map.get(id_pred_nb_val)
-            id_pred_svm = sent_map.get(id_pred_svm_val)
-            try:
-                id_w = waktu_id(row["at"])
 
-                # Insert ke tabel ulasan — eksplisit pakai id_ulasan
-                kol_u = ["id_ulasan", kolom_teks_ulasan]
-                nilai_u = [next_id_ulasan, row["content"]]
-                if "score" in kol_ulasan:
-                    kol_u.append("score"); nilai_u.append(int(row["score"]))
-                if "at_date" in kol_ulasan:
-                    kol_u.append("at_date"); nilai_u.append(row["at"])
-                elif "tanggal" in kol_ulasan:
-                    kol_u.append("tanggal"); nilai_u.append(row["at"])
-                if "content_bersih" in kol_ulasan and kolom_teks_ulasan != "content_bersih":
-                    kol_u.append("content_bersih"); nilai_u.append(row["content_bersih"])
-                sql_u = f"INSERT INTO {nama_tabel_ulasan} ({', '.join(kol_u)}) VALUES ({', '.join(['%s']*len(nilai_u))})"
-                cur.execute(sql_u, tuple(nilai_u))
-                id_u = next_id_ulasan
-                next_id_ulasan += 1
+    # Kolom tabel ulasan (sama untuk semua baris)
+    kol_u = ["id_ulasan", kolom_teks_ulasan]
+    if "score" in kol_ulasan: kol_u.append("score")
+    if "at_date" in kol_ulasan: kol_u.append("at_date")
+    elif "tanggal" in kol_ulasan: kol_u.append("tanggal")
+    if "content_bersih" in kol_ulasan and kolom_teks_ulasan != "content_bersih":
+        kol_u.append("content_bersih")
 
-                # Insert ke fact_sentimen (2 baris: NB + SVM) — eksplisit pakai PK
-                for id_mod_cur, id_pred_cur in [(id_nb, id_pred_nb), (id_svm, id_pred_svm)]:
-                    kolom = []; nilai = []
-                    if kol_pk_fakta:
-                        kolom.append(kol_pk_fakta); nilai.append(next_id_fakta)
-                        next_id_fakta += 1
-                    kolom += ["id_ulasan", "id_aplikasi", "id_waktu", "id_model", "id_sentimen", "id_sentimen_prediksi"]
-                    nilai += [id_u, id_app, id_w, id_mod_cur, id_label, id_pred_cur]
-                    if pakai_prediksi_benar:
-                        kolom.append("prediksi_benar"); nilai.append(id_label == id_pred_cur)
-                    if pakai_data_uji:
-                        kolom.append("data_uji"); nilai.append(False)
-                    # Filter kolom yang tidak ada di schema
-                    kolom_final, nilai_final = [], []
-                    for k, v in zip(kolom, nilai):
-                        if k in kol_fakta:
-                            kolom_final.append(k); nilai_final.append(v)
-                    sql_fakta = f"INSERT INTO fact_sentimen ({', '.join(kolom_final)}) VALUES ({', '.join(['%s']*len(nilai_final))})"
-                    cur.execute(sql_fakta, tuple(nilai_final))
-                conn.commit()
-            except Exception as e:
-                gagal += 1
-                if pesan_error_pertama is None:
-                    pesan_error_pertama = str(e)
-                try: conn.rollback()
-                except Exception: pass
-                conn = get_conn()
-                cur = conn.cursor()
-                # Refresh next_id setelah rollback — tetap pakai MAX dari kedua tabel
-                next_id_ulasan = max(_max_id(nama_tabel_ulasan, "id_ulasan"),
-                                      _max_id("fact_sentimen", "id_ulasan")) + 1
-                if kol_pk_fakta:
-                    next_id_fakta = _max_id("fact_sentimen", kol_pk_fakta) + 1
-    try: conn.commit()
-    except Exception: pass
+    # Kolom tabel fakta (sama untuk semua baris)
+    kol_f = ([kol_pk_fakta] if kol_pk_fakta else []) + [
+        "id_ulasan", "id_aplikasi", "id_waktu", "id_model", "id_sentimen", "id_sentimen_prediksi"]
+    if pakai_prediksi_benar: kol_f.append("prediksi_benar")
+    if pakai_data_uji: kol_f.append("data_uji")
+    kol_f = [k for k in kol_f if k in kol_fakta]
+
+    prog.progress(0.8, text="Menyiapkan data untuk disimpan...")
+    baris_u, baris_f = [], []
+    id_u = next_id_ulasan
+    id_f = next_id_fakta
+    for i, row in df_terpakai.iterrows():
+        id_label = sent_map.get(row["label"])
+        id_pred_nb = sent_map.get(str(pred_nb[i]))
+        id_pred_svm = sent_map.get(str(pred_svm[i]))
+        id_w = waktu_id(row["at"])
+
+        nilai_u = {"id_ulasan": id_u, kolom_teks_ulasan: row["content"], "score": int(row["score"]),
+                   "at_date": row["at"], "tanggal": row["at"], "content_bersih": row["content_bersih"]}
+        baris_u.append(tuple(nilai_u[k] for k in kol_u))
+
+        for id_mod_cur, id_pred_cur in [(id_nb, id_pred_nb), (id_svm, id_pred_svm)]:
+            nilai_f = {"id_ulasan": id_u, "id_aplikasi": id_app, "id_waktu": id_w, "id_model": id_mod_cur,
+                       "id_sentimen": id_label, "id_sentimen_prediksi": id_pred_cur,
+                       "prediksi_benar": id_label == id_pred_cur, "data_uji": False}
+            if kol_pk_fakta:
+                nilai_f[kol_pk_fakta] = id_f
+                id_f += 1
+            baris_f.append(tuple(nilai_f[k] for k in kol_f))
+        id_u += 1
+
+    prog.progress(0.9, text=f"Menyimpan {len(baris_u)} ulasan ke basis data...")
+    conn = get_conn()
+    try:
+        with conn.cursor() as cur:
+            execute_values(cur, f"INSERT INTO {nama_tabel_ulasan} ({', '.join(kol_u)}) VALUES %s",
+                           baris_u, page_size=1000)
+            execute_values(cur, f"INSERT INTO fact_sentimen ({', '.join(kol_f)}) VALUES %s",
+                           baris_f, page_size=1000)
+        conn.commit()
+        next_id_ulasan = id_u
+    except Exception as e:
+        # Semua dibatalkan supaya database tidak setengah terisi
+        try: conn.rollback()
+        except Exception: pass
+        gagal = n_dipakai
+        pesan_error_pertama = str(e)
 
     # Simpan pesan error ke session_state supaya tetap terlihat setelah rerun
     if gagal > 0 and pesan_error_pertama:
@@ -2670,7 +2781,7 @@ def proses_unggahan(user: dict, aplikasi: str, berkas) -> None:
     )
     if gagal > 0 and pesan_error_pertama:
         catatan_lengkap += f" Error: {pesan_error_pertama[:300]}"
-    status_akhir = "Sebagian gagal" if gagal > 0 else "Selesai"
+    status_akhir = ("Gagal" if gagal >= n_dipakai else "Sebagian gagal") if gagal > 0 else "Selesai"
     try:
         eksekusi(
             "INSERT INTO riwayat_pelatihan (waktu, id_user, aplikasi, berkas, jumlah_baris, status, catatan, id_ulasan_awal, id_ulasan_akhir) "
@@ -2692,7 +2803,7 @@ def proses_unggahan(user: dict, aplikasi: str, berkas) -> None:
     except Exception: pass
 
     prog.progress(1.0, text="Selesai.")
-    st.success(
+    flash("success", 
         f"Berhasil memproses {n_dipakai} ulasan untuk {aplikasi}: "
         f"{n_positif} positif, {n_negatif} negatif. "
         f"({n_netral_kata + n_netral_model} netral di-redistribute). "
@@ -2768,10 +2879,21 @@ def aplikasi_utama() -> None:
 
     with st.sidebar:
         st.markdown(
-            '<div class="sidebar-brand">'
-            '<div class="sidebar-brand-icon">📊</div>'
-            '<div>Analisis Sentimen</div>'
-            '</div>',
+            '<div style="padding:0.2rem 0.4rem 1rem 0.4rem; border-bottom:1px solid rgba(255,255,255,0.15); margin-bottom:0.9rem;">'
+            '<div style="font-size:1.15rem; font-weight:800; color:#FFFFFF; letter-spacing:0.01em;">Analisis Sentimen</div>'
+            '<div style="font-size:0.78rem; color:#AFC0D3;">Instagram · TikTok · X</div></div>',
+            unsafe_allow_html=True,
+        )
+        inisial = (user["username"][:2] or "?").upper()
+        st.markdown(
+            f'<div style="display:flex; align-items:center; gap:0.6rem; background:rgba(255,255,255,0.08); '
+            f'border-radius:6px; padding:0.6rem 0.7rem; margin-bottom:1rem;">'
+            f'<div style="width:34px; height:34px; border-radius:50%; background:#8FA3BA; color:#0B2545; '
+            f'display:flex; align-items:center; justify-content:center; font-weight:800; font-size:0.85rem;">{inisial}</div>'
+            f'<div><div style="color:#FFFFFF; font-weight:700; font-size:0.9rem;">{user["username"]}</div>'
+            f'<div style="color:#AFC0D3; font-size:0.75rem;">{user["role"]}</div></div></div>'
+            '<div style="color:#8FA3BA; font-size:0.7rem; font-weight:700; letter-spacing:0.1em; '
+            'text-transform:uppercase; padding:0 0.4rem 0.3rem 0.4rem;">Menu</div>',
             unsafe_allow_html=True,
         )
         aktif = st.session_state.get("halaman_aktif", "Ringkasan")
@@ -2780,13 +2902,8 @@ def aplikasi_utama() -> None:
         if pilihan != aktif:
             st.session_state["halaman_aktif"] = pilihan
             st.rerun()
-        st.markdown("<div style='height:2rem'></div>", unsafe_allow_html=True)
-        st.markdown(
-            f'<div style="color:#64748B; font-size:0.82rem; padding:0 0.6rem 0.4rem 0.6rem;">Masuk sebagai</div>'
-            f'<div style="color:#0A3B5E; font-weight:700; font-size:0.95rem; padding:0 0.6rem 0.2rem 0.6rem;">{user["username"]}</div>'
-            f'<div style="color:#64748B; font-size:0.78rem; padding:0 0.6rem 0.8rem 0.6rem;">Peran: {user["role"]}</div>',
-            unsafe_allow_html=True,
-        )
+        st.markdown("<div style='height:1.5rem; border-bottom:1px solid rgba(255,255,255,0.15); margin-bottom:1rem;'></div>",
+                    unsafe_allow_html=True)
         if st.button("Keluar", use_container_width=True):
             st.session_state.pop("user", None)
             st.rerun()
