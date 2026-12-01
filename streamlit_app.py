@@ -677,6 +677,29 @@ button:disabled, button[disabled] {opacity:0.45 !important; cursor:not-allowed !
 </style>
 """)
 
+_css_render("""
+<style>
+[data-testid="stToolbarActions"], [data-testid="stAppDeployButton"], [data-testid="stMainMenu"],
+[data-testid="stDecoration"], [data-testid="stStatusWidget"] {display:none !important;}
+[data-testid="stHeader"] {background:transparent !important;}
+.block-container {max-width:1320px !important; padding-left:2.2rem !important; padding-right:2.2rem !important; padding-bottom:1.5rem !important;}
+[data-testid="stVerticalBlockBorderWrapper"] {padding:1.15rem 1.3rem 1.25rem 1.3rem !important;}
+.insight {display:flex !important; gap:0.7rem; padding:0.4rem 0 !important; border-bottom:1px solid #EEF2F7; align-items:center !important;}
+.insight-dot {width:6px !important; height:6px !important; border-radius:1px !important; background:#1D3F6E !important; margin-top:0 !important;}
+.insight-text {color:#1F2D3D !important;}
+[data-testid="stSidebar"] [data-testid="stElementContainer"]:has([data-testid="stRadio"]),
+[data-testid="stSidebar"] [data-testid="stRadio"], [data-testid="stSidebar"] [data-testid="stRadioGroup"],
+[data-testid="stSidebar"] [data-testid="stRadioGroup"] > div, [data-testid="stSidebar"] [data-testid="stRadioOption"] {width:100% !important; max-width:none !important;}
+[data-testid="stSidebar"] [data-testid="stRadioGroup"] > div {flex-direction:column !important;}
+[data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .insight) {padding-bottom:0.7rem !important;}
+[data-testid="stDataFrame"] {border:1px solid #DCE3EB; border-radius:6px;}
+.app-footer {margin-top:2rem; padding:0.9rem 0 0.2rem 0; border-top:1px solid #DCE3EB; display:flex;
+    justify-content:space-between; flex-wrap:wrap; gap:0.5rem; font-size:0.75rem; color:#6B7A8C;}
+@media (max-width:768px){ .block-container{padding-left:1rem !important; padding-right:1rem !important;} }
+</style>
+""")
+
+
 
 
 # ---------------------------------------------------------------------------
@@ -1288,34 +1311,6 @@ def halaman_ringkasan() -> None:
     pos_app["pct"] = (pos_app["jumlah"] / pos_app["total_app"] * 100).round(1)
     pos_app = pos_app.sort_values("aplikasi")
 
-    with kartu("Insight Utama"):
-        if len(pos_app) >= 1:
-            tgi = pos_app.sort_values("pct", ascending=False).iloc[0]
-            trd = pos_app.sort_values("pct", ascending=True).iloc[0]
-            t1 = f"{tgi['pct']:.1f}%".replace(".", ",")
-            t2 = f"{trd['pct']:.1f}%".replace(".", ",")
-            st.markdown(
-                f'<div class="insight"><div class="insight-dot"></div>'
-                f'<div class="insight-text"><b>{tgi["aplikasi"]}</b> memiliki proporsi sentimen positif tertinggi '
-                f'({t1}), sedangkan <b>{trd["aplikasi"]}</b> terendah ({t2}).</div></div>',
-                unsafe_allow_html=True,
-            )
-        perf = performa_semua()
-        for app in data["aplikasi"]:
-            sub_app = perf[perf["aplikasi"] == app].sort_values("macro_f1", ascending=False)
-            if not sub_app.empty:
-                tb = sub_app.iloc[0]
-                f1 = f"{tb['macro_f1']:.4f}".replace(".", ",")
-                st.markdown(
-                    f'<div class="insight"><div class="insight-dot"></div>'
-                    f'<div class="insight-text">Pada <b>{app}</b>, model terbaik adalah <b>{tb["model"]}</b> (macro-F1 {f1}).</div></div>',
-                    unsafe_allow_html=True,
-                )
-
-
-# ---------------------------------------------------------------------------
-# Halaman: Perbandingan Sentimen
-# ---------------------------------------------------------------------------
     col_bar, col_pie = st.columns([1.1, 1])
     with col_bar:
         with kartu("Persentase Sentimen Positif per Aplikasi"):
@@ -1362,6 +1357,35 @@ def halaman_ringkasan() -> None:
         total = int(sub["total_app"].max()) if not sub.empty else (positif + negatif)
         with cols[i]: kartu_aplikasi(app, positif, negatif, total)
 
+    st.markdown("<div style='height:0.6rem'></div>", unsafe_allow_html=True)
+    with kartu("Insight Utama"):
+        if len(pos_app) >= 1:
+            tgi = pos_app.sort_values("pct", ascending=False).iloc[0]
+            trd = pos_app.sort_values("pct", ascending=True).iloc[0]
+            t1 = f"{tgi['pct']:.1f}%".replace(".", ",")
+            t2 = f"{trd['pct']:.1f}%".replace(".", ",")
+            st.markdown(
+                f'<div class="insight"><div class="insight-dot"></div>'
+                f'<div class="insight-text"><b>{tgi["aplikasi"]}</b> memiliki proporsi sentimen positif tertinggi '
+                f'({t1}), sedangkan <b>{trd["aplikasi"]}</b> terendah ({t2}).</div></div>',
+                unsafe_allow_html=True,
+            )
+        perf = performa_semua()
+        for app in data["aplikasi"]:
+            sub_app = perf[perf["aplikasi"] == app].sort_values("macro_f1", ascending=False)
+            if not sub_app.empty:
+                tb = sub_app.iloc[0]
+                f1 = f"{tb['macro_f1']:.4f}".replace(".", ",")
+                st.markdown(
+                    f'<div class="insight"><div class="insight-dot"></div>'
+                    f'<div class="insight-text">Pada <b>{app}</b>, model terbaik adalah <b>{tb["model"]}</b> (macro-F1 {f1}).</div></div>',
+                    unsafe_allow_html=True,
+                )
+
+
+# ---------------------------------------------------------------------------
+# Halaman: Perbandingan Sentimen
+# ---------------------------------------------------------------------------
 
 
 def halaman_sentimen() -> None:
@@ -1574,13 +1598,13 @@ def halaman_sentimen() -> None:
                             return "SVM"
                         return nm
 
-                    # Palette: CNB pakai nuansa biru, SVM pakai nuansa orange
+                    # Palette: CNB pakai nuansa biru, SVM pakai nuansa abu
                     # Positif = warna terang/soft, Negatif = warna gelap/tua
                     palette = {
                         ("CNB", "Positif"): "#6C8EB5",   # biru muda
                         ("CNB", "Negatif"): "#1D3F6E",   # biru tua
-                        ("SVM", "Positif"): "#C4A574",   # orange muda
-                        ("SVM", "Negatif"): "#6E5735",   # orange tua
+                        ("SVM", "Positif"): "#9AA8B8",   # abu muda
+                        ("SVM", "Negatif"): "#4A5868",   # abu tua
                     }
 
                     for mdl in model_list:
@@ -1650,13 +1674,13 @@ def halaman_sentimen() -> None:
                     insight_html += "</ul>"
                     st.markdown(
                         f'<div style="padding:0.8rem 1rem; background:#F4F6F9; border-left:4px solid #1D3F6E; border-radius:8px; margin-top:0.8rem;">'
-                        f'<div style="color:#64748B; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.5px; font-weight:600; margin-bottom:0.3rem;">📊 Insight Perbandingan</div>'
+                        f'<div style="color:#64748B; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.5px; font-weight:600; margin-bottom:0.3rem;">Insight Perbandingan</div>'
                         f'{insight_html}'
                         f'</div>',
                         unsafe_allow_html=True,
                     )
                     st.caption(
-                        "💡 **Catatan**: filter di atas pengaruh ke chart ini juga. "
+                        "**Catatan**: filter di atas pengaruh ke chart ini juga. "
                         "Untuk lihat perbandingan semua data, pilih **'Semua aplikasi'** dan **'Semua tahun'**."
                     )
 
@@ -1858,7 +1882,7 @@ def tampilkan_performa_app(app: str, perf: pd.DataFrame, df_metrik: pd.DataFrame
     with kartu(f"Confusion Matrix — {app}"):
         sub_met = df_metrik[df_metrik["aplikasi"] == app]
         model_list = sorted(sub_met["model"].unique())
-        cols = st.columns([1, 1, 0.3])
+        cols = st.columns(2)
         for idx, model_nama in enumerate(model_list[:2]):
             sub_mm = sub_met[sub_met["model"] == model_nama]
             cm = {(a, p): int(n) for a, p, n in zip(sub_mm["aktual"], sub_mm["prediksi"], sub_mm["n"])}
@@ -2913,6 +2937,12 @@ def aplikasi_utama() -> None:
     elif pilihan == "Performa Algoritma": halaman_performa()
     elif pilihan == "Top Keluhan & Pujian": halaman_evaluasi()
     elif pilihan == "Admin": halaman_admin(user)
+
+    st.markdown(
+        '<div class="app-footer"><span>Dashboard Analisis Sentimen Ulasan Aplikasi Media Sosial</span>'
+        '<span>Sumber data: ulasan Google Play Store · Model: Naive Bayes &amp; SVM</span></div>',
+        unsafe_allow_html=True,
+    )
 
 
 def main() -> None:
